@@ -1,0 +1,11 @@
+name = "GELS"
+defaultTargets = ["GELS"]
+
+# Pinned to the Mathlib commit these proofs were written against (2026-11-30).
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "d014d2deeea6dd382f8b2a89208581f1b8843101"
+
+[[lean_lib]]
+name = "GELS"
